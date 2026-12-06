@@ -67,7 +67,7 @@
     "@forsakringskassan/commitlint-config": "4.2.8",
     "@forsakringskassan/eslint-config": "15.14.7",
     "@forsakringskassan/eslint-config-cli": "15.14.7",
-    "@forsakringskassan/prettier-config": "3.7.15",
+    "@forsakringskassan/prettier-config": "3.7.17",
     "@html-validate/release-scripts": "7.7.0",
     "@tsconfig/node22": "22.0.7",
     "@types/node": "22.20.7",
