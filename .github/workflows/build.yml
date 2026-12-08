@@ -33,4 +33,4 @@ jobs:
               uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7
             - run: npm install
             - name: npm-pkg-lint
-              uses: ext/npm-pkg-lint@main
+              uses: ext/npm-pkg-lint@547499465c38cb114f3d71ab5a8373c51cb685f4 # main
