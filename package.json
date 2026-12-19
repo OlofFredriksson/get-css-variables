@@ -69,7 +69,7 @@
     "@forsakringskassan/eslint-config-cli": "15.15.0",
     "@forsakringskassan/prettier-config": "3.7.18",
     "@html-validate/release-scripts": "7.8.0",
-    "@tsconfig/node22": "22.0.8",
+    "@tsconfig/node24": "24.0.0",
     "@types/node": "22.20.8",
     "dts-bundle-generator": "10.0.0",
     "esbuild": "0.28.2",
